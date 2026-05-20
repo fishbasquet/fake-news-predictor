@@ -32,4 +32,13 @@ model.fit(X_train_tfidf, y_train) # Train the model using the training data so t
 predictions = model.predict(X_test_tfidf) # Predictions on whether the headline is real or fake based on the test data. 
 
 accuracy = accuracy_score(y_test, predictions) # Accuracy is calculated by putting the predicted labels against the actual labels in the test set and seeing how many of the predictions were correct.
-print(accuracy)
+print(accuracy) 
+
+# Code that could be used in a program that intakes an article and outputs whether it is real or fake.
+# def predictor(headline) :
+#     headline_vector = vectorizer.transform([headline])
+#     prediction = model.predict(headline_vector)
+#     if prediction [0] == 0 :
+#         print("Fake news detected")
+#     else : 
+#         print("Real news detected")
