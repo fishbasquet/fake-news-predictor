@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# Data files (optional)
+*.csv
+*.pkl
+*.h5
+
+# OS files
+.DS_Store
+Thumbs.db
